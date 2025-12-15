@@ -19,11 +19,8 @@ function Letter() {
     <>
       <div id='hello'>
         <p>
-          Merry Christmas everybody! Like a second string quarterback coming straight off the bench to lead the game winning drive, this Christmas card is brought to you by the one and only <span style={{textDecoration: 'line-through'}}>Geno Smith</span> Nyle Miura! It’s been a hectic but ultimately memorable first year as part of the Kumasaka family. As you can see, they’re already putting me to work (<span style={{textDecoration: 'line-through'}}>help me</span>). But I think it’s the least I can do for welcoming me into their family. 
-          <br/><br/>
-          The biggest event we did together this year was our trip to Korea and Japan! In Korea, we explored Seoul, took some pictures wearing traditional Hanboks, visited some KDrama landmarks, and ate tons. And in Japan, we explored Tokyo/Osaka, visited TeamLab Planets, hit baseballs in a batting cage, shopped, and had delicious omakase. I sometimes hear about how going on trips with a group of friends/family can be very telling about the stability of those relationships. And I’m happy to inform that the trip did not tear our family apart!
-          <br/><br/>
-          Now as for the individuals, Kellie has refused to provide me with any further information. So this is purely based on what I know…
+          And could it be any happier a holiday than the return of your favorite author? That’s right – Jill is back! Firstly, I apologize for depriving you of my presence for an additional year. Apparently, we have a new (and rather uninformed) addition to the newsletter rotation. This year, our family miraculously took two trips with the full roster to Kauai and Disneyland! From retirements to new jobs, a lot happened in 2025. I’ve missed you and I KNOW you’ve missed me so let’s get into it!
+
         </p>
         <h3>BHK (AKA Dub)</h3>
         <p>
