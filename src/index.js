@@ -8,11 +8,20 @@ import Icons from "uikit/dist/js/uikit-icons";
 import "./index.css";
 import Snowfall from "react-snowfall";
 import dub3 from "./images/final.png"
+import { createBrowserRouter } from "react-router-dom";
+import Home from "./components/Home/Home.js";
 
 const snowflake3 = document.createElement("img");
 snowflake3.src = dub3;
-
 const images = [snowflake3];
+const router = createBrowserRouter([
+  {
+    path: "/",
+    element: (<Home/>)
+  }, {
+    path: "/2023"
+  }
+])
 
 UIkit.use(Icons);
 

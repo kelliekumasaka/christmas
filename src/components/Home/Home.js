@@ -3,7 +3,7 @@ import "./Home.css"
 
 function Home(){
     return (
-        <h1>HAPPY HOLIDAYS, LOYAL KUMASAKA READERS!</h1>
+        <h1>Merry Christmas!!</h1>
     )
 };
 
