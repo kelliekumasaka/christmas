@@ -22,7 +22,7 @@ function Letter() {
       </p>
       <h3>Dubbie</h3>
       <p>
-      Dubbie had one busy year… being retired. As per usual, this year was full of traveling (and leaving his dog behind): went to Spain and Portugal, golfed in California and Hawaii with their besties, cheered at the New York marathon, and, of course, saw the Seahawks win in San Francisco. He started new hobbies too, like pickling (one of my personal favorites), reading more books, dog walking Kaia, and going to concerts. He is now the biggest fan of Bruno Mars, knows who Raye is, and will go around telling my sisters “your husband is coming”. Dubbie says his greatest accomplishment this year was finishing the 3 Body Problem book... idk. 
+      Dubbie had one busy year… being retired. As per usual, this year was full of traveling (and leaving his dog behind): went to Spain and Portugal, golfed in California and Hawaii with their besties, cheered at the New York marathon, and, of course, saw the Seahawks win in San Francisco. His hobbies this year included pickling (one of my personal favorites), reading more books, dog walking Kaia, and going to concerts. He is now the biggest fan of Bruno Mars, knows who Raye is, and will go around telling my sisters “your husband is coming”. Dubbie says his greatest accomplishment this year was finishing the 3 Body Problem book... idk. 
       </p>
       <h3>Mubbie</h3>
       <p>
@@ -38,7 +38,7 @@ function Letter() {
       </p>
       <h3>Lisa</h3>
       <p>
-      This year was also a busy one for Lisa. She finally graduated med school and said one of her highlights was the “golden era of 4th year med school” where she went to the gym every day, vacationed to Portugal with her bestie and went to New York… honestly med school sounds pretty chill. Now, Lisa is back in Seattle with her dog Kaia, and an intern at Swedish Cherry Hill! Her life is suffering 80+ hour work weeks and eating hospital food out necessity, but she’s delivered babies (!!) and managed diabetes (presumably not her own). 
+      This year was also a busy one for Lisa. She finally graduated med school and said one of her highlights was the “golden era of 4th year med school” where she went to the gym every day, vacationed to Portugal with her bestie and went to New York… honestly med school sounds pretty chill. Now, Lisa is back in Seattle with her dog Kaia, and an intern at Swedish Cherry Hill! Her life is suffering 80+ hour work weeks and eating hospital food out of necessity, but she’s delivered babies (!!) and managed diabetes (presumably not her own). 
       </p>
       <h3>Jeel</h3>
       <p>
