@@ -16,121 +16,50 @@ function Letter() {
   // }
 
   return (
-    <>
-      <div id="hello">
-        <p>
-          And could it be any happier a holiday than the return of your favorite
-          author? That’s right – Jill is back! Firstly, I apologize for
-          depriving you of my presence for an additional year. Apparently, we
-          have a new (and rather uninformed) addition to the newsletter
-          rotation. This year, our family miraculously took two trips with the
-          full roster to Kauai and Disneyland! From retirements to new jobs, a
-          lot happened in 2025. I’ve missed you and I KNOW you’ve missed me so
-          let’s get into it!
-        </p>
-        <h3>Dubbie</h3>
-        <p>
-          Dubbie has been busy this year with watching the Mariners’ historic
-          playoff run, going on golfing trips with friends, and unintentionally
-          buying matching jackets with Uncle Chris. He also officiated his
-          friend’s wedding (poor Kevin had no other options). Perhaps most
-          notable of all – he is officially retired since July! This is likely
-          not a surprise to many of you since several readers were part of his
-          celebration in Seattle or Hawaii or Japan… needless to say, Dubbie is
-          living his best life. He plans to use his newfound freedom learning
-          how to pickle (10/10 hobby – very useful and delicious), speaking
-          foreign languages (1/10 faith that this will happen), and
-          “strengthening relationships with friends and relatives” (… if you
-          happen to fall into this unfortunate category… I’m sorry).
-        </p>
-        <h3>Mubbie</h3>
-        <p>
-          Mubbie had a very Mubbie year of golfing, kdramaing, and serving at
-          the church with the only major disruption change to her peace being
-          the addition of a retired Dubbie. As mentioned above, my mom and dad
-          went to Japan together - along with the entirety of Presby and
-          everyone they know. They relaxed at a private Onsen, went golfing with
-          “lunch after 9” (… AM? PM? Idk man I’m just the author), and sent
-          wayyyy too many low-quality photos to their children. Mubbie also
-          visited all 4 major islands of Hawaii this year! Overall, she
-          continues to thrive and appreciates any and all prayers as she enters
-          into an era of lots of Dubbie.
-        </p>
-        <h3>Kiwi</h3>
-        <p>
-          Moving on to “Kiwi” AKA “Keloid” AKA “Sprout” AKA “Lisa, I mean Jill,
-          I mean Kellie” (coined by my mother). Kiwi left her old job and
-          started working as a software development engineer (or “SWE” as the
-          kids say) at Slate Auto this year! Her side hustle was dogsitting for
-          friends and relatives and she dogsat one particularly stinky
-          labradoodle for a total of 2 months while our parents galivanted
-          around Japan. Kiwi also continued her reign as a member of the
-          Underdog Softball Champions (a very coveted title), played more
-          volleyball, and got back into running. Outside of her athletic
-          endeavors, Kiwi went to several weddings and started serving on her
-          church’s events team. She also turned 30… tough.
-        </p>
-        <h3>Niru</h3>
-        <p>
-          Nyle continues to be my favorite brother-in-law (barely). This year,
-          Nyle went solo snowboarding, continued shredding at the skatepark, and
-          attended multiple kpop concerts (← this makes him sound very cool). He
-          also went to Pokémon card shows and got laid off (← less cool). He
-          ALSO got a new job at Genius and is now best friends with Drake (←
-          back to cool, even though the second part is a lie). Since Niru is
-          new(ish) to many of you - I am introducing the “Niru Fun Fact”
-          segment. This year’s NFF is that he has ~eczema~! We love an itchy
-          king.
-        </p>
-        <h3>Tow Tow</h3>
-        <p>
-          Lisa is officially wrapping up medical school at OHSU! She submitted
-          her residency application for Family Medicine (woohoo!!!) and is now
-          slaying residency interviews. This year, she fundraised for a free
-          clinic, attended 4 weddings, and went on several trips to the Oregon
-          coast. She also witnessed the Mariners winning the ALDS game 5, which
-          was “the best day of my life lol.” That’s right folks – not Kellie and
-          Nyle’s wedding. Mariners game 5. Lisa continues to gym with the
-          aspiration of becoming a “muscle mommy” and occasionally drags her
-          less athletically inclined little sister with her to the gym.
-        </p>
-        <h3>Me (Jill)</h3>
-        <p>
-          I am still in medical school at OHSU and currently taking a year break
-          from clinicals to get my masters in public health. This year, I went
-          to Vietnam, Singapore, and Chicago in the middle of summer and sweated
-          my life out, played more volleyball, and “studied” with friends at
-          cafes around Portland. It’s been a year of humbling clinical
-          experiences, countless crashouts, and lots of good memories with good
-          people.
-        </p>
-        <h3>Luna Puna Tuna Wuna</h3>
-        <p>
-          This year started a little rough for our furry friend. She was
-          struggling to walk around and had difficulty getting up from the
-          ground. We apprehensively brought her to the vet who said her body
-          condition score was 6.5/9. Interpretation? Luna is too fat. Thus began
-          Luna’s (unwanted) weight-loss journey. She is now in pristine health,
-          besides her infamous stinky breath. If you see her, please give her
-          lots of congratulation pets on her transformation.
-        </p>
-        <p>
-          Well that about sums it up! It’s been another eventful year and we at
-          Kumasaka Newsletter Co. thank you for your continued support of our
-          unpaid labor. If you would like to join the workers in solidarity of
-          our quest to demand compensation from “The Man” (AKA Dubbie), please
-          voice your opinions when you see him. Thanks for reading and Merry
-          Christmas!!!
-        </p>
-        <p style={{ textAlign: "center" }}>Love,</p>
-        <p style={{ textAlign: "center" }}>The Kumasakas</p>
-      </div>
+    <div id="hello">
+      <p>
+      Back due to popular demand, I, Kellie, have returned to bring you the latest and greatest on the Kumasaka family! Firstly, I want to thank YOU all, the faithful readers of the Kumasaka Newsletter, for your continued patronage. It has been another big year for our family, including an engagement, a house purchase, a graduation, and, most importantly, a Seahawks Super Bowl win! 
+      </p>
+      <h3>Dubbie</h3>
+      <p>
+      Dubbie had one busy year… being retired. As per usual, this year was full of traveling (and leaving his dog behind): went to Spain and Portugal, golfed in California and Hawaii with their besties, cheered at the New York marathon, and, of course, saw the Seahawks win in San Francisco. His hobbies this year included pickling (one of my personal favorites), reading more books, dog walking Kaia, and going to concerts. He is now the biggest fan of Bruno Mars, knows who Raye is, and will go around telling my sisters “your husband is coming”. Dubbie says his greatest accomplishment this year was finishing the 3 Body Problem book... idk. 
+      </p>
+      <h3>Mubbie</h3>
+      <p>
+      2026 found Mubbie constantly in Hawaii… or at least 3 times this year. She also put in the miles (leaving her dog behind) and travelled to Arizona for Spring Training, also went to Spain and Portugal, and most notably travelled to Vegas for the BTS concert (K-drama group for the win!). She made really cute candy (bracelets) and brought actual candy to hand out and was happy she knew 2 of the songs they played. Mubbie also began volunteering at Cafe Gratis and still serves as a deacon at Presby.
+      </p>
+      <h3>Kellie</h3>
+      <p>
+        For me, 2026 was full of stand-ups, “we’ll circle back to that”, and providing timelines to relevant stakeholders at Slate Auto as a backend software engineer. Between work and business trips, I also played in a couple volleyball and softball leagues, read a lot of books, served at Seattle Upper Room on the events team, and started teaching kids at the Japanese Language School on Saturdays. The biggest thing that happened this year was that we bought a house (message me for the address!) and my lowlight was wiring away all of our money… but we’re so thankful and excited to officially move-in sometime in January! 
+      </p>
+      <h3>Nyle</h3>
+      <p>
+        This year Nyle added another sport to his repertoire: golf. From never going to the range to going on multiple golf trips with the boyz, Nyle’s goal is still to break 100 (hasn’t happened yet as of this letter). The rest of his year was full of concerts (yes, TWICE again), product design work at Genius, traveling to Europe for the first time, Pokemon card vending, watching the Seahawks win the NFC championship in-person (his 2026 highlight), and, most recently, fixing up our new house! He has a lot of ideas already diagrammed out in Figma, but it doesn’t look like any of my suggestions made it in there… Anyway, here’s this year’s NFF (Nyle Fun Fact): when he was 23, he had stress-induced shingles! Stay relaxed out there, folks, and go to therapy.
+      </p>
+      <h3>Lisa</h3>
+      <p>
+      This year was also a busy one for Lisa. She finally graduated med school and said one of her highlights was the “golden era of 4th year med school” where she went to the gym every day, vacationed to Portugal with her bestie and went to New York… honestly med school sounds pretty chill. Now, Lisa is back in Seattle with her dog Kaia, and an intern at Swedish Cherry Hill! Her life is suffering 80+ hour work weeks and eating hospital food out of necessity, but she’s delivered babies (!!) and managed diabetes (presumably not her own). 
+      </p>
+      <h3>Jeel</h3>
+      <p>
+      Out of all of us, Jill may have had the most exciting year this year. She finished up her MPH (miles per hour?) and is now in her 3rd year at OHSU in Portland. In between studying and menty-bs (can stand for both mental breakdowns and mental health breaks… both work here), she found time to ski at Whistler, run a half marathon, travel to Vietnam and Hong Kong in the summer heat, and play volleyball at Seaside. During Jill’s fall break, she went to Hawaii, where her boyfriend, now fiancé, David surprised her and proposed! We were all there to witness the beautiful event, with smiles and some tears all around. (Daveed, we cannot express how thankful we are as a family that we can hand off Jill to you.)
+      </p>
+      <h3>Luna</h3>
+      <p>
+      Luna is the same old fluffy, energetic, halitosis-prone doggo and was unfortunately unable to make an appearance on our Christmas card this year (sorry, Grandma!). Besides being abandoned by her owners, Luna enjoys her snacks, napping, and is still trying to figure out how to interact with her cousin Kaia. 
+      </p>
+      <p>
+        Thank you all for reading this year's "Keeping up with the Kumasaka's"!
+      </p>
+      <p style={{textAlign: 'center'}}>Love,</p>
+      <p style={{textAlign: 'center'}}>The Kumasaka fam</p>
       {/* <form onSubmit={submitHandler}>
         <input placeholder='Name' id='user' onChange={(event) => setName(event.target.value)} name='user' value={name}/>
         <input placeholder='Comment' id='comment' onChange={(event) => setComment(event.target.value)}  name='comment' value={comment}/>
         <button type='submit'>Submit</button>
       </form> */}
-    </>
+      <p>*Not AI-generated content</p>
+    </div>
   );
 }
 
