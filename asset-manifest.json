@@ -1,14 +1,25 @@
 {
   "files": {
-    "main.css": "/christmas/static/css/main.95e6f9a6.css",
-    "main.js": "/christmas/static/js/main.83ed69e7.js",
-    "static/media/final.png": "/christmas/static/media/final.bd76b184a0cbef1015e5.png",
+    "main.css": "/christmas/static/css/main.289b3169.chunk.css",
+    "main.js": "/christmas/static/js/main.1ae837bc.chunk.js",
+    "main.js.map": "/christmas/static/js/main.1ae837bc.chunk.js.map",
+    "runtime-main.js": "/christmas/static/js/runtime-main.139b13de.js",
+    "runtime-main.js.map": "/christmas/static/js/runtime-main.139b13de.js.map",
+    "static/css/2.8a29eb35.chunk.css": "/christmas/static/css/2.8a29eb35.chunk.css",
+    "static/js/2.659c742d.chunk.js": "/christmas/static/js/2.659c742d.chunk.js",
+    "static/js/2.659c742d.chunk.js.map": "/christmas/static/js/2.659c742d.chunk.js.map",
     "index.html": "/christmas/index.html",
-    "main.95e6f9a6.css.map": "/christmas/static/css/main.95e6f9a6.css.map",
-    "main.83ed69e7.js.map": "/christmas/static/js/main.83ed69e7.js.map"
+    "static/css/2.8a29eb35.chunk.css.map": "/christmas/static/css/2.8a29eb35.chunk.css.map",
+    "static/css/main.289b3169.chunk.css.map": "/christmas/static/css/main.289b3169.chunk.css.map",
+    "static/js/2.659c742d.chunk.js.LICENSE.txt": "/christmas/static/js/2.659c742d.chunk.js.LICENSE.txt",
+    "static/media/IMG_7850.3b6b90f7.png": "/christmas/static/media/IMG_7850.3b6b90f7.png",
+    "static/media/final.bd76b184.png": "/christmas/static/media/final.bd76b184.png"
   },
   "entrypoints": [
-    "static/css/main.95e6f9a6.css",
-    "static/js/main.83ed69e7.js"
+    "static/js/runtime-main.139b13de.js",
+    "static/css/2.8a29eb35.chunk.css",
+    "static/js/2.659c742d.chunk.js",
+    "static/css/main.289b3169.chunk.css",
+    "static/js/main.1ae837bc.chunk.js"
   ]
 }
